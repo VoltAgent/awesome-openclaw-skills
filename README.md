@@ -165,7 +165,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | | | |
 |---|---|---|
 | [Git & GitHub](#git--github) (167) | [Marketing & Sales](#marketing--sales) (111) | [Communication](#communication) (146) |
-| [Coding Agents & IDEs](#coding-agents--ides) (1184) | [Productivity & Tasks](#productivity--tasks) (208) | [Speech & Transcription](#speech--transcription) (48) |
+| [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (208) | [Speech & Transcription](#speech--transcription) (48) |
 | [Browser & Automation](#browser--automation) (323) | [AI & LLMs](#ai--llms) (163) | [Smart Home & IoT](#smart-home--iot) (41) |
 | [Web & Frontend Development](#web--frontend-development) (906) | [Data & Analytics](#data--analytics) (28) | [Shopping & E-commerce](#shopping--e-commerce) (51) |
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
@@ -249,7 +249,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 - [zambo](https://clawhub.ai/zambodotdev/skills/zambo) - Give your AI hands: 120 MCP tools via one URL.
 - [deja-search](https://clawhub.ai/vshulcz/deja-search) - Search past coding agent sessions across 44 harnesses locally.
 - [deja-reflect](https://clawhub.ai/vshulcz/deja-reflect) - Review session decisions and recurring command failures, then save durable project rules with deja remember.
-> **[View all 1200 skills in Coding Agents & IDEs →](categories/coding-agents-and-ides.md)**
+> **[View all 1165 skills in Coding Agents & IDEs →](categories/coding-agents-and-ides.md)**
 </details>
 
 <details open>
