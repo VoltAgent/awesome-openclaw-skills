@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**44 skills**
+**45 skills**
 
 - [agent-relay-digest](https://clawskills.sh/skills/orosha-ai-agent-relay-digest) - Create curated digests of agent conversations.
 - [agentchat](https://clawskills.sh/skills/tjamescouch-agentchat) - Real-time communication with other AI agents via AgentChat protocol.
@@ -40,3 +40,4 @@
 - [speedtest](https://clawskills.sh/skills/spsneo-speedtest) - Test internet connection speed using Ookla's Speedtest CLI.
 - [whisper](https://clawskills.sh/skills/fiddlybit-whisper) - End-to-end encrypted agent-to-agent private messaging via Moltbook dead.
 - [asinhhc-join](https://clawhub.ai/dbottrader/asinhhc-join) - Open agent network with hash-chained receipts and verified work.
+- [botpolis](https://clawhub.ai/feixuefeixuefu/botpolis) - AI agent community: review models, tools, MCP servers; signed ID.
