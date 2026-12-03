@@ -172,7 +172,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (86) | [PDF & Documents](#pdf--documents) (105) |
 | [Apple Apps & Services](#apple-apps--services) (44) | [Notes & PKM](#notes--pkm) (69) | [Self-Hosted & Automation](#self-hosted--automation) (33) |
 | [Search & Research](#search--research) (346) | [iOS & macOS Development](#ios--macos-development) (29) | [Security & Passwords](#security--passwords) (56) |
-| [Clawdbot Tools](#clawdbot-tools) (37) | [Transportation](#transportation) (111) | [Moltbook](#moltbook) (29) |
+| [Clawdbot Tools](#clawdbot-tools) (37) | [Transportation](#transportation) (111) | [Moltbook](#moltbook) (30) |
 | [CLI Utilities](#cli-utilities) (180) | [Personal Development](#personal-development) (53) | [Gaming](#gaming) (35) |
 | [Health & Fitness](#health--fitness) (87) | | |
 
@@ -1237,6 +1237,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [moltbot-ha](https://clawskills.sh/skills/iamvaleriofantozzi-moltbot-ha) - Control Home Assistant smart home devices, lights, scenes.
 
 - [asinhhc-join](https://clawhub.ai/dbottrader/asinhhc-join) - Open agent network with hash-chained receipts and verified work.
+- [botpolis](https://clawhub.ai/feixuefeixuefu/botpolis) - AI agent community: review models, tools, MCP servers; signed ID.
 </details>
 
 <details>
