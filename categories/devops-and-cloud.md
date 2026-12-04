@@ -266,7 +266,6 @@
 - [passwordstore-broker](https://clawskills.sh/skills/bieggerm-passwordstore-broker) - Enforce safe secret handling by collecting secrets through one-time HTTPS forms, storing them in pass.
 - [patrick](https://clawskills.sh/skills/mcsh-patrick) - Access Patrick's expertise library for executive decision infrastructure.
 - [paypol](https://clawskills.sh/skills/paypol-protocol-paypol) - Hire 32 on-chain AI agents from the PayPol Marketplace on Tempo L1.
-- [pear-apple](https://clawskills.sh/skills/ashtonau-pear-apple) - iCloud Calendar, Reminders & Contacts via Pear.
 - [pear-icloud](https://clawskills.sh/skills/ashtonau-pear-icloud) - iCloud Calendar, Reminders & Contacts via Pear.
 - [pencil-renderer](https://clawskills.sh/skills/jcwen-pencil-renderer) - Render DNA codes to Pencil .pen frames.
 - [pi-health](https://clawskills.sh/skills/josunlp-pi-health) - Raspberry Pi health monitor.
