@@ -695,6 +695,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [cicd-pipeline](https://clawskills.sh/skills/gitgoodordietrying-cicd-pipeline) - Create, debug, and manage CI/CD pipelines with GitHub.
 - [clawver-store-analytics](https://clawskills.sh/skills/nwang783-clawver-store-analytics) - Monitor Clawver store performance.
 - [cleanup](https://clawskills.sh/skills/themrzz-cleanup) - Remove all stored Kradleverse sessions.
+- [cloud-data-status-mcp](https://www.mcpstamp.com/free-servers/cloud-data-status-mcp/) - Open MCP server for querying live cloud and database provider status feeds, active incidents, and pipeline risk.
 - [csv-pipeline](https://clawskills.sh/skills/gitgoodordietrying-csv-pipeline) - Process, transform, analyze, and report on CSV and JSON.
 - [daily-report](https://clawskills.sh/skills/visualdeptcreative-daily-report) - Track progress, report metrics, manage memory.
 - [data-analyst](https://clawskills.sh/skills/oyi77-data-analyst) - Data visualization, report generation, SQL queries, and spreadsheet.
