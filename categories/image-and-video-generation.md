@@ -3,7 +3,7 @@
 [← Back to main list](../README.md#table-of-contents)
 
 <<<<<<< HEAD
-**175 skills**
+**176 skills**
 =======
 **172 skills**
 >>>>>>> pr603
@@ -186,3 +186,4 @@
 =======
 - [feeling-search](https://clawhub.ai/xixi048/feeling-search) - Turn one vague feeling into the matching visual style.
 >>>>>>> pr603
+- [klingai](https://clawhub.ai/klingai-dev/klingai) - Generate AI videos, images, and motion with Kling AI.
