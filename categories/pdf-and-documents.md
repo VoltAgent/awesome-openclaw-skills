@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**111 skills**
+**112 skills**
 
 - [abixus-core-v1](https://clawskills.sh/skills/taofisio-abixus-core-v1) - A high-performance validation layer for autonomous agent consistency on Polygon PoS.
 - [add-watermark-to-pdf](https://clawskills.sh/skills/crossservicesolutions-add-watermark-to-pdf) - Add a text watermark to one or multiple PDFs by uploading them to the Solutions API, polling until completion.
@@ -107,3 +107,4 @@
 - [xapi-labs](https://clawskills.sh/skills/glacier-luo-xapi-labs) - Aggregated API platform for AI agents.
 - [xapi123123](https://clawskills.sh/skills/glacier-luo-xapi123123) - Aggregated API platform for AI agents.
 - [bluente-translate](https://clawskills.sh/skills/varsmallrookie-bluente-translate) - Translate your documents with formatting intact in 2 minutes.
+- [zitieku-print](https://clawhub.ai/bryancat/zitieku-print) - Generate printable Chinese and English handwriting practice worksheets.
