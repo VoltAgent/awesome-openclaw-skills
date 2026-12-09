@@ -169,7 +169,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | [Browser & Automation](#browser--automation) (323) | [AI & LLMs](#ai--llms) (163) | [Smart Home & IoT](#smart-home--iot) (41) |
 | [Web & Frontend Development](#web--frontend-development) (906) | [Data & Analytics](#data--analytics) (28) | [Shopping & E-commerce](#shopping--e-commerce) (51) |
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
-| [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (86) | [PDF & Documents](#pdf--documents) (105) |
+| [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (86) | [PDF & Documents](#pdf--documents) (106) |
 | [Apple Apps & Services](#apple-apps--services) (44) | [Notes & PKM](#notes--pkm) (69) | [Self-Hosted & Automation](#self-hosted--automation) (33) |
 | [Search & Research](#search--research) (346) | [iOS & macOS Development](#ios--macos-development) (29) | [Security & Passwords](#security--passwords) (56) |
 | [Clawdbot Tools](#clawdbot-tools) (37) | [Transportation](#transportation) (111) | [Moltbook](#moltbook) (29) |
@@ -1127,8 +1127,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [confluence](https://clawskills.sh/skills/francisbrero-confluence) - Search and manage Confluence pages and spaces using confluence-cli.
 - [bluente-translate](https://clawskills.sh/skills/varsmallrookie-bluente-translate) - Translate your documents with formatting intact in 2 minutes.
 - [skywork-document](https://clawskills.sh/skills/gxcun17-skywork-document) - Generate professional documents from prompts with automatic web search for up-to-date content.
+- [zitieku-print](https://clawhub.ai/bryancat/zitieku-print) - Generate printable Chinese and English handwriting practice worksheets.
 
-> **[View all 110 skills in PDF & Documents →](categories/pdf-and-documents.md)**
+> **[View all 111 skills in PDF & Documents →](categories/pdf-and-documents.md)**
 </details>
 
 <details>
