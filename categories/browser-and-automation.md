@@ -257,6 +257,7 @@
 - [sports-betting](https://clawskills.sh/skills/skinnynoizze-sports-betting) - Place and claim decentralized sports bets on-chain via Pinwin and Azuro: real-time odds, high liquidity, no custody.
 - [stability-ai](https://clawskills.sh/skills/1999azzar-stability-ai) - Generate high-quality images via Stability AI API (SDXL, SD3, Stable Image Core)
 - [stakingverse-lukso](https://clawskills.sh/skills/luksoagent-stakingverse-lukso) - Stake LYX tokens on Stakingverse (LUKSO liquid staking)
+- [staticbox](https://clawskills.sh/skills/nimorotem-staticbox) - Give an agent an always-on Chrome on a fixed US home IP that keeps its logins between runs and opens sites that refuse cloud browsers.
 - [stealth-proxy](https://clawskills.sh/skills/h4gen-stealth-proxy) - Meta-skill for secure network tunnel setup, geo-access diagnostics, and leak-aware task resumption by orchestrating.
 - [stealthy-google-search](https://clawskills.sh/skills/itzsubhadip-stealthy-google-search) - Google search via Scrapling’s StealthyFetcher/StealthySession.
 - [stock-picker-orchestrator](https://clawskills.sh/skills/ndtchan-stock-picker-orchestrator) - Acts as a meta-orchestrator that routes stock-analysis requests across data, macro/news, and valuation skills.
