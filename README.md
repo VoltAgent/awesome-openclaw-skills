@@ -283,6 +283,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 - [ak-rss-24h-brief](https://clawskills.sh/skills/seandong-ak-rss-24h-brief) - Read RSS/Atom feeds from an OPML list, fetch articles from the last N hours, and generate a Chinese categorized.
 - [adspower-browser](https://clawskills.sh/skills/adspower-adspower-browser) - Use when the user asks to create or manage AdsPower browsers, groups, tags, proxies, or check status via AdsPower Local API.
 - [duoplus-agent](https://clawskills.sh/skills/duoplusofficial-duoplus-agent) - Control DuoPlus cloud phones via ADB.
+- [staticbox](https://clawhub.ai/nimorotem/skills/staticbox) - Give an agent an always-on Chrome on a fixed US home IP that keeps its logins between runs and opens sites that refuse cloud browsers.
 
 > **[View all 323 skills in Browser & Automation →](categories/browser-and-automation.md)**
 </details>
