@@ -1203,8 +1203,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [thumbgate](https://clawhub.ai/igorganapolsky/thumbgate) - Blocks known-bad agent tool calls before they run.
 - [clawvet](https://clawhub.ai/MohibShaikh/clawvet) - Offline AST security scanner and install gate for skills.
 
-> **[View all 56 skills in Security & Passwords →](categories/security-and-passwords.md)**
 - [ori-safe-self-improve](https://clawhub.ai/chanathepb-netizen/ori-safe-self-improve) - Poison-resistant self-improving skill with offline secret sanitization.
+
+> **[View all 57 skills in Security & Passwords →](categories/security-and-passwords.md)**
 </details>
 
 <details>
