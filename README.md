@@ -1204,6 +1204,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [clawvet](https://clawhub.ai/MohibShaikh/clawvet) - Offline AST security scanner and install gate for skills.
 
 > **[View all 56 skills in Security & Passwords →](categories/security-and-passwords.md)**
+- [ori-safe-self-improve](https://clawhub.ai/chanathepb-netizen/ori-safe-self-improve) - Poison-resistant self-improving skill with offline secret sanitization.
 </details>
 
 <details>
