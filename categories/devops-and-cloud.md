@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**378 skills**
+**379 skills**
 
 - [0x0-messenger](https://clawskills.sh/skills/eijiac24-0x0-messenger) - Send and receive P2P messages using disposable numbers and PINs.
 - [12306](https://clawskills.sh/skills/kirorab-12306) - Query China Railway 12306 for train schedules, remaining tickets, and station info.
@@ -385,3 +385,4 @@
 =======
 - [undo-first](https://clawhub.ai/thiennhant95/undo-first) - No undo path, no action: snapshots, risk gate, verified restore.
 >>>>>>> pr615
+- [logbrew-debug-production](https://clawhub.ai/furkanerday/skills/logbrew-debug-production) - Debug production bugs from LogBrew errors, logs, and traces.
