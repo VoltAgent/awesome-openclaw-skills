@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**56 skills**
+**57 skills**
 
 - [1password](https://clawskills.sh/skills/steipete-1password) - Set up and use 1Password CLI (op).
 - [1claw](https://clawskills.sh/skills/kmjones1979-1claw) - HSM-backed vault for agent secrets; store, rotate, share securely.
@@ -63,3 +63,4 @@
 =======
 - [skill-firewall](https://clawhub.ai/thiennhant95/skill-firewall) - Antivirus for agent skills: static scanner, 30 rules, SARIF output.
 >>>>>>> pr615
+- [ori-safe-self-improve](https://clawhub.ai/chanathepb-netizen/ori-safe-self-improve) - Poison-resistant self-improving skill with offline secret sanitization.
