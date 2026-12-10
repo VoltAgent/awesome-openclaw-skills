@@ -119,3 +119,4 @@
 - [breakreach](https://clawhub.ai/samuelrondot/breakreach) - Schedule and publish posts on 19 social networks.
 - [email-marketing-bible](https://clawhub.ai/cosmoblk/email-marketing-bible) - Data-backed email marketing: flows, deliverability, copy and ESP control.
 - [bulkpublish](https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish) - Schedule and publish to real social accounts on 15 networks.
+- [the-seo-agent](https://clawhub.ai/jeremy665/the-seo-agent) - SEO audits, keyword research, Search Console insights, CMS publishing.
