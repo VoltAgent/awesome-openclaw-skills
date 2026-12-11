@@ -3,7 +3,7 @@
 [← Back to main list](../README.md#table-of-contents)
 
 <<<<<<< HEAD
-**111 skills**
+**112 skills**
 =======
 **110 skills**
 >>>>>>> pr611
@@ -119,3 +119,4 @@
 - [breakreach](https://clawhub.ai/samuelrondot/breakreach) - Schedule and publish posts on 19 social networks.
 - [email-marketing-bible](https://clawhub.ai/cosmoblk/email-marketing-bible) - Data-backed email marketing: flows, deliverability, copy and ESP control.
 - [bulkpublish](https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish) - Schedule and publish to real social accounts on 15 networks.
+- [seo-technical-audit-ai-geo](https://clawhub.ai/clearstream-api/seo-technical-audit-ai-geo) - Audit websites for SEO, llms.txt, and AI search bots.
