@@ -612,7 +612,8 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [email-marketing-bible](https://clawhub.ai/cosmoblk/email-marketing-bible) - Data-backed email marketing: flows, deliverability, copy and ESP control.
 - [fuxux-openclaw-skill](https://clawhub.ai/abogitoff/fuxux-openclaw-skill) - Schedule and publish social media posts to 12 platforms.
 - [bulkpublish](https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish) - Schedule and publish to real social accounts on 15 networks.
-> **[View all 111 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
+- [the-seo-agent](https://clawhub.ai/jeremy665/the-seo-agent) - SEO audits, keyword research, Search Console insights, CMS publishing.
+> **[View all 112 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
 </details>
 
 <details>
