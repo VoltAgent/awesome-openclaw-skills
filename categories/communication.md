@@ -151,3 +151,4 @@
 - [atomicmail](https://clawhub.ai/atomicmail/atomicmail) - Agent-owned @atomicmail.ai inbox over JMAP. PoW signup, no API keys.
 - [ai-calls-china-phone](https://clawhub.ai/ustczz/skills/ai-calls-china-phone) - AI phone calls and inbound reception for mainland China.
 - [assistant-mail](https://clawhub.ai/assistantmail/skills/assistant-mail) - Allowlist/consent agent email for small-team operators.
+- [mcpmails-physical](https://github.com/FlicLabs/mcpmails-mcp/tree/main/skills/mcpmails-physical) - Send real physical USPS mail (photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, bulk CSV, and EDDM drops) from OpenClaw over Streamable HTTP MCP (`https://mcpmails.com/mcp`) with Stripe or HTTP x402 Base USDC.
