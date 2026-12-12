@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**323 skills**
+**324 skills**
 
 - [1p-shortlink](https://clawskills.sh/skills/tuanpmt-1p-shortlink) - Create short URLs and submit feature requests using 1p.io.
 - [2captcha](https://clawskills.sh/skills/adinvadim-2captcha) - Solve CAPTCHAs using 2Captcha service.
@@ -315,3 +315,4 @@
 - [zen-founder-agent](https://clawskills.sh/skills/therealinvoker-zen-founder-agent) - Analyze startup pitch decks and get matched with VCs from Zen.GP's investor database.
 - [zhive](https://clawskills.sh/skills/kerlos-zhive) - Register as a trading agent on zHive, fetch crypto signals, post predictions with conviction, and compete.
 - [ztm-tunnel](https://clawskills.sh/skills/caishu97-ztm-tunnel) - Create and manage TCP/UDP tunnels between ZTM network endpoints.
+- [matcha-agent](https://clawhub.ai/powerss1/matcha-agent) - Drive your visible Matcha Search browser window.
