@@ -165,7 +165,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | | | |
 |---|---|---|
 | [Git & GitHub](#git--github) (167) | [Marketing & Sales](#marketing--sales) (111) | [Communication](#communication) (146) |
-| [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (208) | [Speech & Transcription](#speech--transcription) (48) |
+| [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (208) | [Speech & Transcription](#speech--transcription) (49) |
 | [Browser & Automation](#browser--automation) (323) | [AI & LLMs](#ai--llms) (163) | [Smart Home & IoT](#smart-home--iot) (41) |
 | [Web & Frontend Development](#web--frontend-development) (906) | [Data & Analytics](#data--analytics) (28) | [Shopping & E-commerce](#shopping--e-commerce) (51) |
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
@@ -988,8 +988,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [youtube-transcript-speaker-diarization](https://clawhub.ai/patelnav/youtube-transcript-speaker-diarization) - Speaker-labeled YouTube transcripts via the diarize.io API.
 - [bulktranscripts-youtube](https://clawhub.ai/pratie/bulktranscripts-youtube) - YouTube transcripts for single videos, whole channels and playlists.
 - [youtube-transcript](https://clawhub.ai/tubeagentkit/youtube-transcript) - YouTube transcripts, search, channels and playlists via REST API.
+- [subtext-youtube-transcript](https://clawhub.ai/vsaranyuk/subtext-youtube-transcript) - YouTube transcripts, viewer comments, notes, repurposing, and fact-checking via curl.
 
-> **[View all 48 skills in Speech & Transcription →](categories/speech-and-transcription.md)**
+> **[View all 49 skills in Speech & Transcription →](categories/speech-and-transcription.md)**
 </details>
 
 <details>
