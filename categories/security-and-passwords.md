@@ -58,8 +58,5 @@
 - [xpr-agent-operator](https://clawskills.sh/skills/paulgnz-xpr-agent-operator) - Operate an autonomous AI agent on XPR Network's trustless registry.
 - [xproof](https://clawskills.sh/skills/jasonxkensei-xproof) - Certify agent outputs on the MultiversX blockchain.
 - [thumbgate](https://clawhub.ai/igorganapolsky/thumbgate) - Blocks known-bad agent tool calls before they run.
-<<<<<<< HEAD
 - [clawvet](https://clawhub.ai/MohibShaikh/clawvet) - Offline AST security scanner and install gate for skills.
-=======
 - [skill-firewall](https://clawhub.ai/thiennhant95/skill-firewall) - Antivirus for agent skills: static scanner, 30 rules, SARIF output.
->>>>>>> pr615
