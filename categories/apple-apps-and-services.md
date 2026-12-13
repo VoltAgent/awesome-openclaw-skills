@@ -47,3 +47,4 @@
 - [skill-email-management](https://clawskills.sh/skills/latisen-skill-email-management) - Expert email management assistant for Apple.
 - [testflight-monitor](https://clawskills.sh/skills/jon-xo-testflight-monitor) - Monitor available TestFlight beta slots with smart app lookups and silent batch checking.
 - [voice-wake-say](https://clawskills.sh/skills/xadenryan-voice-wake-say) - Speak responses aloud on macOS using the built-in `say`.
+- [pear-apple](https://clawhub.ai/ashtonau/pear-apple) - Manage iCloud calendars, contacts, and legacy CalDAV reminders through Pear.
