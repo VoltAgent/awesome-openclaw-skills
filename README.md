@@ -167,7 +167,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (111) | [Communication](#communication) (147) |
 | [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (211) | [Speech & Transcription](#speech--transcription) (46) |
 | [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (163) | [Smart Home & IoT](#smart-home--iot) (40) |
-| [Web & Frontend Development](#web--frontend-development) (906) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
+| [Web & Frontend Development](#web--frontend-development) (907) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
 | [DevOps & Cloud](#devops--cloud) (377) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
 | [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
 | [Apple Apps & Services](#apple-apps--services) (44) | [Notes & PKM](#notes--pkm) (70) | [Self-Hosted & Automation](#self-hosted--automation) (32) |
@@ -342,7 +342,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [agentpay](https://clawskills.sh/skills/kar69-96-agentpay) - Buy things from real websites on behalf of your human.
 - [website-generator](https://clawhub.sh/clowreed/skills/website-generator) - Describe your business and B12 builds a polished, launch-ready website right from your agent. No code, no designer, no waiting.
 - [webly](https://clawhub.ai/tokifyi/skills/webly) - Publish websites or share files at a live URL.
-> **[View all 906 skills in Web & Frontend Development →](categories/web-and-frontend-development.md)**
+- [shipstatic](https://clawhub.ai/shipstatic-com/skills/shipstatic) - Publish sites at a live link, no account needed.
+
+> **[View all 907 skills in Web & Frontend Development →](categories/web-and-frontend-development.md)**
 </details>
 
 <details>
