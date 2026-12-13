@@ -165,7 +165,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | | | |
 |---|---|---|
 | [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (112) | [Communication](#communication) (148) |
-| [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (211) | [Speech & Transcription](#speech--transcription) (47) |
+| [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (211) | [Speech & Transcription](#speech--transcription) (48) |
 | [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (164) | [Smart Home & IoT](#smart-home--iot) (40) |
 | [Web & Frontend Development](#web--frontend-development) (907) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
@@ -998,8 +998,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [bulktranscripts-youtube](https://clawhub.ai/pratie/bulktranscripts-youtube) - YouTube transcripts for single videos, whole channels and playlists.
 - [youtube-transcript](https://clawhub.ai/tubeagentkit/youtube-transcript) - YouTube transcripts, search, channels and playlists via REST API.
 - [subtext-youtube-transcript](https://clawhub.ai/vsaranyuk/subtext-youtube-transcript) - YouTube transcripts, viewer comments, notes, repurposing, and fact-checking via curl.
+- [vidnavigator-watch](https://clawhub.ai/vidnavigator/vidnavigator-watch) - Watch, transcribe and search YouTube, TikTok and Instagram videos.
 
-> **[View all 47 skills in Speech & Transcription →](categories/speech-and-transcription.md)**
+> **[View all 48 skills in Speech & Transcription →](categories/speech-and-transcription.md)**
 </details>
 
 <details>
