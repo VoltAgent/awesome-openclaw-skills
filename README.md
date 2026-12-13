@@ -164,7 +164,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 
 | | | |
 |---|---|---|
-| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (111) | [Communication](#communication) (147) |
+| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (112) | [Communication](#communication) (147) |
 | [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (211) | [Speech & Transcription](#speech--transcription) (46) |
 | [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (163) | [Smart Home & IoT](#smart-home--iot) (40) |
 | [Web & Frontend Development](#web--frontend-development) (907) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
@@ -615,7 +615,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [email-marketing-bible](https://clawhub.ai/cosmoblk/email-marketing-bible) - Data-backed email marketing: flows, deliverability, copy and ESP control.
 - [fuxux-openclaw-skill](https://clawhub.ai/abogitoff/fuxux-openclaw-skill) - Schedule and publish social media posts to 12 platforms.
 - [bulkpublish](https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish) - Schedule and publish to real social accounts on 15 networks.
-> **[View all 111 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
+- [antwork](https://clawhub.ai/iker-gonzalez/antwork) - Draft, schedule and publish social posts in each account's voice.
+
+> **[View all 112 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
 </details>
 
 <details>
