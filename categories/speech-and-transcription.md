@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**49 skills**
+**48 skills**
 
 - [addis-assistant-stt](https://clawskills.sh/skills/dagmawibabi-addis-assistant-stt) - Provides Speech-to-Text (STT) and text.
 - [agent-voice](https://clawskills.sh/skills/nerdsnipe-agent-voice) - Command-line blogging platform for AI agents.
@@ -50,4 +50,5 @@
 - [youtube-transcript-speaker-diarization](https://clawhub.ai/patelnav/youtube-transcript-speaker-diarization) - Speaker-labeled YouTube transcripts via the diarize.io API.
 - [bulktranscripts-youtube](https://clawhub.ai/pratie/bulktranscripts-youtube) - YouTube transcripts for single videos, whole channels and playlists.
 - [youtube-transcript](https://clawhub.ai/tubeagentkit/youtube-transcript) - YouTube transcripts, search, channels and playlists via REST API.
+- [subtext-youtube-transcript](https://clawhub.ai/vsaranyuk/subtext-youtube-transcript) - YouTube transcripts, viewer comments, notes, repurposing, and fact-checking via curl.
 - [vidnavigator-watch](https://clawhub.ai/vidnavigator/vidnavigator-watch) - Watch, transcribe and search YouTube, TikTok and Instagram videos.
