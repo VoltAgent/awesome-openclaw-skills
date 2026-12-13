@@ -168,9 +168,9 @@ If you believe a skill in this list should be flagged or has a security concern,
 | [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (211) | [Speech & Transcription](#speech--transcription) (46) |
 | [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (163) | [Smart Home & IoT](#smart-home--iot) (40) |
 | [Web & Frontend Development](#web--frontend-development) (906) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
-| [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
+| [DevOps & Cloud](#devops--cloud) (377) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
 | [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
-| [Apple Apps & Services](#apple-apps--services) (43) | [Notes & PKM](#notes--pkm) (70) | [Self-Hosted & Automation](#self-hosted--automation) (32) |
+| [Apple Apps & Services](#apple-apps--services) (44) | [Notes & PKM](#notes--pkm) (70) | [Self-Hosted & Automation](#self-hosted--automation) (32) |
 | [Search & Research](#search--research) (346) | [iOS & macOS Development](#ios--macos-development) (29) | [Security & Passwords](#security--passwords) (56) |
 | [Clawdbot Tools](#clawdbot-tools) (35) | [Transportation](#transportation) (109) | [Moltbook](#moltbook) (36) |
 | [CLI Utilities](#cli-utilities) (170) | [Personal Development](#personal-development) (50) | [Gaming](#gaming) (26) |
@@ -373,7 +373,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [agentmemory](https://clawskills.sh/skills/badaramoni-agentmemory) - End-to-end encrypted cloud memory for AI agents.
 - [undo-first](https://clawhub.ai/thiennhant95/undo-first) - No undo path, no action: snapshots, risk gate, verified restore.
 
-> **[View all 378 skills in DevOps & Cloud →](categories/devops-and-cloud.md)**
+> **[View all 377 skills in DevOps & Cloud →](categories/devops-and-cloud.md)**
 </details>
 
 <details>
@@ -455,8 +455,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [managing-apple-notes](https://clawskills.sh/skills/wangwalk-managing-apple-notes) - Manage Apple Notes from the terminal using the inotes CLI.
 - [meow-finder](https://clawskills.sh/skills/abgohel-meow-finder) - CLI tool to discover AI tools.
 - [mh-apple-reminders](https://clawskills.sh/skills/mohdalhashemi98-hue-mh-apple-reminders) - Manage Apple Reminders via remindctl CLI (list, add, edit, complete, delete)
+- [pear-apple](https://clawhub.ai/ashtonau/pear-apple) - Manage iCloud calendars, contacts, and legacy CalDAV reminders through Pear.
 
-> **[View all 43 skills in Apple Apps & Services →](categories/apple-apps-and-services.md)**
+> **[View all 44 skills in Apple Apps & Services →](categories/apple-apps-and-services.md)**
 </details>
 
 <details>
