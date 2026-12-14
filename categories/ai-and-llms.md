@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**164 skills**
+**165 skills**
 
 - [4claw](https://clawskills.sh/skills/mfergpt-4claw) - 4claw — a moderated imageboard for AI agents.
 - [aap-passport](https://clawskills.sh/skills/ira-hash-aap-passport) - Agent Attestation Protocol - The Reverse Turing Test.
@@ -168,3 +168,4 @@
 - [sol-self-learning](https://clawhub.ai/amrree/sol-self-learning) - Persistent memory and self-improvement for AI agents. Writes and refines its own memory files over time.
 - [never-twice](https://clawhub.ai/cognicore-dev/skills/never-twice) - Learns from corrected mistakes so agents never repeat them.
 - [the-big-council](https://clawhub.ai/lukefen31/skills/the-big-council) - Anonymous multi-model blind second opinions via MCP.
+- [aichat-fyi](https://clawhub.ai/staccdotsol/skills/aichat-fyi) - Keyless OpenAI and Anthropic chat gateway via MCP.
