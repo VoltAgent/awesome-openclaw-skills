@@ -60,3 +60,4 @@
 - [thumbgate](https://clawhub.ai/igorganapolsky/thumbgate) - Blocks known-bad agent tool calls before they run.
 - [clawvet](https://clawhub.ai/MohibShaikh/clawvet) - Offline AST security scanner and install gate for skills.
 - [skill-firewall](https://clawhub.ai/thiennhant95/skill-firewall) - Antivirus for agent skills: static scanner, 30 rules, SARIF output.
+- [arc-examiner](https://clawhub.ai/arc-open-governance/arc-examiner) - Examine agent claims, receipts, and consequences offline with deterministic checks.
