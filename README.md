@@ -171,7 +171,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
 | [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
 | [Apple Apps & Services](#apple-apps--services) (44) | [Notes & PKM](#notes--pkm) (70) | [Self-Hosted & Automation](#self-hosted--automation) (32) |
-| [Search & Research](#search--research) (346) | [iOS & macOS Development](#ios--macos-development) (29) | [Security & Passwords](#security--passwords) (56) |
+| [Search & Research](#search--research) (346) | [iOS & macOS Development](#ios--macos-development) (29) | [Security & Passwords](#security--passwords) (57) |
 | [Clawdbot Tools](#clawdbot-tools) (35) | [Transportation](#transportation) (109) | [Moltbook](#moltbook) (36) |
 | [CLI Utilities](#cli-utilities) (170) | [Personal Development](#personal-development) (50) | [Gaming](#gaming) (26) |
 | [Health & Fitness](#health--fitness) (84) | | |
@@ -1213,8 +1213,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 
 - [thumbgate](https://clawhub.ai/igorganapolsky/thumbgate) - Blocks known-bad agent tool calls before they run.
 - [clawvet](https://clawhub.ai/MohibShaikh/clawvet) - Offline AST security scanner and install gate for skills.
+- [arc-examiner](https://clawhub.ai/arc-open-governance/arc-examiner) - Examine agent claims, receipts, and consequences offline with deterministic checks.
 
-> **[View all 56 skills in Security & Passwords →](categories/security-and-passwords.md)**
+> **[View all 57 skills in Security & Passwords →](categories/security-and-passwords.md)**
 </details>
 
 <details>
