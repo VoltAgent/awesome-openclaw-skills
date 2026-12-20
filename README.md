@@ -617,6 +617,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [fuxux-openclaw-skill](https://clawhub.ai/abogitoff/fuxux-openclaw-skill) - Schedule and publish social media posts to 12 platforms.
 - [bulkpublish](https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish) - Schedule and publish to real social accounts on 15 networks.
 - [antwork](https://clawhub.ai/iker-gonzalez/antwork) - Draft, schedule and publish social posts in each account's voice.
+- [postey](https://clawhub.ai/posteyai/postey) - AI social media manager: per-network captions, posts on approval.
 
 > **[View all 112 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
 </details>
