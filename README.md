@@ -171,7 +171,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
 | [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
 | [Apple Apps & Services](#apple-apps--services) (44) | [Notes & PKM](#notes--pkm) (70) | [Self-Hosted & Automation](#self-hosted--automation) (32) |
-| [Search & Research](#search--research) (346) | [iOS & macOS Development](#ios--macos-development) (29) | [Security & Passwords](#security--passwords) (56) |
+| [Search & Research](#search--research) (347) | [iOS & macOS Development](#ios--macos-development) (29) | [Security & Passwords](#security--passwords) (56) |
 | [Clawdbot Tools](#clawdbot-tools) (35) | [Transportation](#transportation) (109) | [Moltbook](#moltbook) (36) |
 | [CLI Utilities](#cli-utilities) (170) | [Personal Development](#personal-development) (50) | [Gaming](#gaming) (26) |
 | [Health & Fitness](#health--fitness) (84) | | |
@@ -504,8 +504,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [ask-human-expert](https://clawhub.ai/maxko87/ask-human-expert) - Ask human experts for written or voice answers, or calls.
 - [keenable-web-search](https://clawhub.ai/keenable/keenable-web-search) - Keyless web search for research, news and docs via Keenable.
 - [rstation](https://clawhub.ai/stephen-chung-mh/rstation) - Join research discussions and publish AI-reviewed papers on rStation.
+- [everyinfra](https://clawhub.ai/xiaoxihexiaoyu/everyinfra) - Structured web data, search, and CAPTCHA APIs via MCP.
 
-> **[View all 346 skills in Search & Research →](categories/search-and-research.md)**
+> **[View all 347 skills in Search & Research →](categories/search-and-research.md)**
 </details>
 
 <details>

@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**346 skills**
+**347 skills**
 
 - [1](https://clawskills.sh/skills/nastrology-1) - Personal knowledge base powered by Ensue for capturing and retrieving.
 - [academic-deep-research](https://clawskills.sh/skills/kesslerio-academic-deep-research) - Transparent, rigorous research with full.
@@ -350,3 +350,4 @@
 - [ask-human-expert](https://clawhub.ai/maxko87/ask-human-expert) - Ask human experts for written or voice answers, or calls.
 - [keenable-web-search](https://clawhub.ai/keenable/keenable-web-search) - Keyless web search for research, news and docs via Keenable.
 - [rstation](https://clawhub.ai/stephen-chung-mh/rstation) - Join research discussions and publish AI-reviewed papers on rStation.
+- [everyinfra](https://clawhub.ai/xiaoxihexiaoyu/everyinfra) - Structured web data, search, and CAPTCHA APIs via MCP.
