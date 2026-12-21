@@ -688,6 +688,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [model-hierarchy-skill](https://clawhub.ai/zscole/skills/model-hierarchy-skill) - Route tasks to cheaper models based on complexity.
 - [never-twice](https://clawhub.ai/cognicore-dev/skills/never-twice) - Learns from corrected mistakes so agents never repeat them.
 - [the-big-council](https://clawhub.ai/lukefen31/skills/the-big-council) - Anonymous multi-model blind second opinions via MCP.
+- [agent-memory-discipline](https://clawhub.ai/olyati/agent-memory-discipline) - Guides agents to flag contradictions and preserve decision history.
 
 > **[View all 164 skills in AI & LLMs →](categories/ai-and-llms.md)**
 </details>
