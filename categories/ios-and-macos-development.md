@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**29 skills**
+**30 skills**
 
 - [agent-defibrillator](https://clawskills.sh/skills/hazy2go-agent-defibrillator) - Watchdog that monitors your AI agent gateway and restarts it when it crashes.
 - [android-transfer-skill](https://clawskills.sh/skills/aadipapp-android-transfer-skill) - Securely transfers files from macOS to Android with checksum verification and path validation.
@@ -33,3 +33,4 @@
 - [toolguard-daemon-control](https://clawskills.sh/skills/johnnylambada-toolguard-daemon-control) - Manage long-running processes as macOS launchd services.
 - [v2rayn](https://clawskills.sh/skills/qiangwang375-wq-v2rayn) - Manage V2RayN proxy client on macOS with auto-failover.
 - [wopr-clock](https://clawskills.sh/skills/seanweiyi-wopr-clock) - A retro W.O.P.R. style countdown clock (WarGames inspired) for tracking the TACO event.
+- [stringers](https://clawhub.ai/komako-workshop/skills/stringers) - Indie mobile app builder skill: 300+ iOS UI styles (DESIGN.md), 100 60fps SwiftUI/Expo motions, 166+ paywall teardowns, 814 winning video ads, 1,000 ASO storefronts, offline App Store preflight & 807 tested design skills.

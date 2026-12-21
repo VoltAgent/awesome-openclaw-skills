@@ -171,7 +171,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
 | [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
 | [Apple Apps & Services](#apple-apps--services) (44) | [Notes & PKM](#notes--pkm) (70) | [Self-Hosted & Automation](#self-hosted--automation) (32) |
-| [Search & Research](#search--research) (346) | [iOS & macOS Development](#ios--macos-development) (29) | [Security & Passwords](#security--passwords) (56) |
+| [Search & Research](#search--research) (346) | [iOS & macOS Development](#ios--macos-development) (30) | [Security & Passwords](#security--passwords) (56) |
 | [Clawdbot Tools](#clawdbot-tools) (35) | [Transportation](#transportation) (109) | [Moltbook](#moltbook) (36) |
 | [CLI Utilities](#cli-utilities) (170) | [Personal Development](#personal-development) (50) | [Gaming](#gaming) (26) |
 | [Health & Fitness](#health--fitness) (84) | | |
@@ -823,7 +823,8 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [toolguard-daemon-control](https://clawskills.sh/skills/johnnylambada-toolguard-daemon-control) - Manage long-running processes as macOS launchd services.
 - [v2rayn](https://clawskills.sh/skills/qiangwang375-wq-v2rayn) - Manage V2RayN proxy client on macOS with auto-failover.
 
-> **[View all 29 skills in iOS & macOS Development →](categories/ios-and-macos-development.md)**
+- [stringers](https://clawhub.ai/komako-workshop/skills/stringers) - Indie mobile app builder skill: 300+ iOS UI styles (DESIGN.md), 100 60fps SwiftUI/Expo motions, 166+ paywall teardowns, 814 winning video ads, 1,000 ASO storefronts, offline App Store preflight & 807 tested design skills.
+> **[View all 30 skills in iOS & macOS Development →](categories/ios-and-macos-development.md)**
 </details>
 
 <details>
