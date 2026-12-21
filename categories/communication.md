@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**148 skills**
+**149 skills**
 
 - [aa](https://clawskills.sh/skills/azvast-aa) - This skill enables the agent to **automatically answer Gmail messages on behalf of a client**.
 - [agent-mail](https://clawskills.sh/skills/rimelucci-agent-mail) - Email inbox for AI agents.
@@ -152,3 +152,4 @@
 - [ai-calls-china-phone](https://clawhub.ai/ustczz/skills/ai-calls-china-phone) - AI phone calls and inbound reception for mainland China.
 - [assistant-mail](https://clawhub.ai/assistantmail/skills/assistant-mail) - Allowlist/consent agent email for small-team operators.
 - [sending-emails](https://clawhub.ai/mailtrap/sending-emails) - Mailtrap email sending, templates, contacts, domains and inbound email.
+- [clawcall-dev](https://clawhub.ai/clawcall-dev/skills/clawcall-dev) - Place real US phone calls, navigate phone menus, wait on hold, and return transcripts.
