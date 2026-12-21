@@ -166,7 +166,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 |---|---|---|
 | [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (112) | [Communication](#communication) (148) |
 | [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (211) | [Speech & Transcription](#speech--transcription) (48) |
-| [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (164) | [Smart Home & IoT](#smart-home--iot) (40) |
+| [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (165) | [Smart Home & IoT](#smart-home--iot) (40) |
 | [Web & Frontend Development](#web--frontend-development) (907) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
 | [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
@@ -688,8 +688,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [model-hierarchy-skill](https://clawhub.ai/zscole/skills/model-hierarchy-skill) - Route tasks to cheaper models based on complexity.
 - [never-twice](https://clawhub.ai/cognicore-dev/skills/never-twice) - Learns from corrected mistakes so agents never repeat them.
 - [the-big-council](https://clawhub.ai/lukefen31/skills/the-big-council) - Anonymous multi-model blind second opinions via MCP.
+- [aichat-fyi](https://clawhub.ai/staccdotsol/skills/aichat-fyi) - Keyless OpenAI and Anthropic chat gateway via MCP.
 
-> **[View all 164 skills in AI & LLMs →](categories/ai-and-llms.md)**
+> **[View all 165 skills in AI & LLMs →](categories/ai-and-llms.md)**
 </details>
 
 <details>
