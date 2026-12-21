@@ -169,7 +169,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (164) | [Smart Home & IoT](#smart-home--iot) (40) |
 | [Web & Frontend Development](#web--frontend-development) (907) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
-| [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
+| [Image & Video Generation](#image--video-generation) (176) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
 | [Apple Apps & Services](#apple-apps--services) (44) | [Notes & PKM](#notes--pkm) (70) | [Self-Hosted & Automation](#self-hosted--automation) (32) |
 | [Search & Research](#search--research) (346) | [iOS & macOS Development](#ios--macos-development) (29) | [Security & Passwords](#security--passwords) (56) |
 | [Clawdbot Tools](#clawdbot-tools) (35) | [Transportation](#transportation) (109) | [Moltbook](#moltbook) (36) |
@@ -422,7 +422,8 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [ai-photo-restyler](https://clawhub.ai/beatra-ai/ai-photo-restyler) - Restyle photos as anime, manga, or watercolor, keeping subjects recognizable.
 - [viral-video-teardown-remake](https://clawhub.ai/beatra-ai/viral-video-teardown-remake) - Break down a short video's beats, then remake it.
 - [archlang](https://clawhub.ai/chanmeng666/archlang) - Floor plans as code; the compiler draws and checks them.
-> **[View all 175 skills in Image & Video Generation →](categories/image-and-video-generation.md)**
+- [scenepond](https://clawhub.ai/lingozhi/scenepond) - Voiced AI video, 45s lip-sync, and 4K image generation.
+> **[View all 176 skills in Image & Video Generation →](categories/image-and-video-generation.md)**
 </details>
 
 <details>
