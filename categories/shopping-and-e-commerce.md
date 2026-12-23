@@ -52,3 +52,4 @@
 - [whop-cli](https://clawskills.sh/skills/g9pedro-whop-cli) - Manage Whop digital products store — create products, plans, track payments, manage memberships.
 - [vistoya](https://clawhub.ai/vistoya/vistoya-fashion) - search engine for fashion/apparel discovery/shopping based on semantic or structured filter.
 - [takeout-coupon](https://clawhub.ai/moooai/takeout-coupon) - Chinese food-delivery coupon codes for Meituan, Ele.me and JD.
+- [chargebackdesk-check-disputes](https://clawhub.ai/dheerajitbhu/chargebackdesk-check-disputes) - Inspect open Stripe chargebacks and disputes with deadlines, answer evidence questions, and review draft responses via ChargebackDesk's hosted MCP server.
