@@ -116,3 +116,4 @@
 - [email-marketing-bible](https://clawhub.ai/cosmoblk/email-marketing-bible) - Data-backed email marketing: flows, deliverability, copy and ESP control.
 - [bulkpublish](https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish) - Schedule and publish to real social accounts on 15 networks.
 - [antwork](https://clawhub.ai/iker-gonzalez/antwork) - Draft, schedule and publish social posts in each account's voice.
+- [a1lane-schedule-posts](https://clawhub.ai/dheerajitbhu/a1lane-schedule-posts) - Schedule and publish social posts across 12 platforms, plus 6 community connectors, with post-publish delivery receipts via A1 Lane's hosted MCP server.
