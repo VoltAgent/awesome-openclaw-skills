@@ -962,6 +962,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [pilot-protocol](https://clawhub.ai/teoslayer/pilot-protocol) - Encrypted peer-to-peer messaging, trust, and task delegation between agents.
 - [atomicmail](https://clawhub.ai/atomicmail/atomicmail) - Agent-owned @atomicmail.ai inbox over JMAP. PoW signup, no API keys.
 - [sending-emails](https://clawhub.ai/mailtrap/sending-emails) - Mailtrap email sending, templates, contacts, domains and inbound email.
+- [x0x](https://clawhub.ai/jimcollinson/skills/x0x) - Lets all your AIs talk to each other.
 
 > **[View all 148 skills in Communication →](categories/communication.md)**
 </details>
