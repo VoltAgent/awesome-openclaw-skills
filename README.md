@@ -416,13 +416,14 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [skywork-design](https://clawskills.sh/skills/gxcun17-skywork-design) - Generate and edit images via Skywork Image for posters, logos and more.
 
 - [ai-video-remix](https://clawskills.sh/skills/abu-shotai-ai-video-remix) - AI-driven video remix from local library using ShotAI.
+- [martllm](https://clawhub.ai/nhocqn/martllm) - Image, video, music and speech generation, priced per call.
 - [modellix-design](https://clawhub.ai/modellix/modellix-design) - Run Modellix image, video, and audio workflows.
 - [riffkit](https://clawhub.ai/riffkit/riffkit) - Riff a winning TikTok into your own product video.
 - [openshorts](https://clawhub.ai/mutonby/openshorts) - Turn long videos into vertical clips and publish them.
 - [ai-photo-restyler](https://clawhub.ai/beatra-ai/ai-photo-restyler) - Restyle photos as anime, manga, or watercolor, keeping subjects recognizable.
 - [viral-video-teardown-remake](https://clawhub.ai/beatra-ai/viral-video-teardown-remake) - Break down a short video's beats, then remake it.
 - [archlang](https://clawhub.ai/chanmeng666/archlang) - Floor plans as code; the compiler draws and checks them.
-> **[View all 175 skills in Image & Video Generation →](categories/image-and-video-generation.md)**
+> **[View all 176 skills in Image & Video Generation →](categories/image-and-video-generation.md)**
 </details>
 
 <details>
