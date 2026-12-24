@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**175 skills**
+**176 skills**
 
 - [aada](https://clawskills.sh/skills/rylena-aada) - Create and send fun, personality-rich promotional messages from one agent to the Moltbook audience.
 - [ace-music](https://clawskills.sh/skills/fspecii-ace-music) - Generate AI music using ACE-Step 1.5 via ACE Music's free API.
@@ -103,6 +103,7 @@
 - [kai-tw-figma](https://clawskills.sh/skills/kai-tw-kai-tw-figma) - Interact with the Figma REST API to read files, export layers/components as images, and retrieve comments.
 - [kie-ai-skill](https://clawskills.sh/skills/jon-xo-kie-ai-skill) - Unified API access to multiple AI models via kie.ai - image generation (Nano Banana Pro, Flux, 4o-image) at 30-80%.
 - [kraken-pro](https://clawskills.sh/skills/in-liberty420-kraken-pro) - Manage Kraken exchange accounts — portfolio, market data, trading, earn/staking, ledger export.
+- [martllm](https://clawhub.ai/nhocqn/martllm) - Image, video, music and speech generation, priced per call.
 - [macos-local-voice](https://clawskills.sh/skills/strrl-macos-local-voice) - Local STT and TTS on macOS using native Apple capabilities.
 - [media-writing](https://clawskills.sh/skills/alvinecarn-media-writing) - You are a professional media writing expert with extensive experience in creating engaging and impactful content.
 - [medical-specialty-briefs](https://clawskills.sh/skills/johnyquest7-medical-specialty-briefs) - Generate daily or on-demand medical research briefs for any medical specialty.
