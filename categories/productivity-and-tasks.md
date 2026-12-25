@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**211 skills**
+**212 skills**
 
 - [4to1-planner](https://clawskills.sh/skills/qingxuantang-4to1-planner) - AI planning coach using the 4To1 Method™ — turn 4-year vision into daily action.
 - [4todo](https://clawskills.sh/skills/blackstorm-4todo) - Manage 4todo (4to.do) from chat.
@@ -215,3 +215,4 @@
 - [sol-scribe](https://clawhub.ai/amrree/sol-scribe) - Book writing companion for long-form creative projects — chapter planning, narrative consistency, and AI-assisted drafting.
 - [scvd-tab](https://clawhub.ai/seancrecord/scvd-tab) - Track tool spending, trial conversions, and unused subscriptions for AI agents.
 - [frihet-erp](https://clawhub.ai/frihet-io/frihet-erp) - AI-native ERP for business operations, documents, CRM, and team workflows.
+- [lemongraph](https://clawhub.ai/thegeorgekats/lemongraph) - Personal task manager and meeting point for daily priorities and agents: turns conversations into action items with exact quotes and people notes over MCP.
