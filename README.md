@@ -617,6 +617,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [fuxux-openclaw-skill](https://clawhub.ai/abogitoff/fuxux-openclaw-skill) - Schedule and publish social media posts to 12 platforms.
 - [bulkpublish](https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish) - Schedule and publish to real social accounts on 15 networks.
 - [antwork](https://clawhub.ai/iker-gonzalez/antwork) - Draft, schedule and publish social posts in each account's voice.
+- [b2b-sales-proposal](https://clawhub.ai/dealportrait/skills/b2b-sales-proposal) - Create co-branded interactive B2B sales proposals and track forwards.
 
 > **[View all 112 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
 </details>
