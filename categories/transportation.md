@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**109 skills**
+**110 skills**
 
 - [accountsos](https://clawskills.sh/skills/paulgosnell-accountsos) - AI-native accounting for UK micro-businesses.
 - [aetherlang-strategy](https://clawskills.sh/skills/contrario-aetherlang-strategy) - > Game theory, Monte Carlo simulations, behavioral economics, and competitive war gaming.
@@ -113,4 +113,4 @@
 - [vulnerability-scanner](https://clawskills.sh/skills/brandonwise-vulnerability-scanner) - Advanced vulnerability analysis for OWASP 2025, supply chain security, attack surface mapping, and risk prioritization.
 - [zerodha-kite](https://clawskills.sh/skills/jatinbansal1998-zerodha-kite) - Route natural-language trading/account queries to the correct `zerodha` CLI command with exact flags, validation.
 - [proxybase-openclaw-skill](https://clawskills.sh/skills/proxybase-user-proxybase-openclaw-skill) - No one can block your claw after this. Automatically provisions socks5 proxies.
-
+- [haotoo-trip-planner](https://clawhub.ai/wayne-enyaw/haotoo-trip-planner) - Plan and optimize verified travel itineraries via HaoToo MCP.

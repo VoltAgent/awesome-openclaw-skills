@@ -172,7 +172,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
 | [Apple Apps & Services](#apple-apps--services) (44) | [Notes & PKM](#notes--pkm) (70) | [Self-Hosted & Automation](#self-hosted--automation) (32) |
 | [Search & Research](#search--research) (346) | [iOS & macOS Development](#ios--macos-development) (29) | [Security & Passwords](#security--passwords) (56) |
-| [Clawdbot Tools](#clawdbot-tools) (35) | [Transportation](#transportation) (109) | [Moltbook](#moltbook) (36) |
+| [Clawdbot Tools](#clawdbot-tools) (35) | [Transportation](#transportation) (110) | [Moltbook](#moltbook) (36) |
 | [CLI Utilities](#cli-utilities) (170) | [Personal Development](#personal-development) (50) | [Gaming](#gaming) (26) |
 | [Health & Fitness](#health--fitness) (84) | | |
 
@@ -859,8 +859,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [camino-route](https://clawskills.sh/skills/james-southendsolutions-camino-route) - Get detailed routing between two points with distance, duration, and optional turn-by-turn directions.
 - [tongtu-china-travel](https://clawhub.ai/jesse-tzx/skills/tongtu-china-travel) - Multilingual travel guide for foreign tourists visiting China — flights, hotels, trains, attractions, visa, payment, and transport via FlyAI.
 - [traffic-standards-kb](https://clawhub.ai/solvex-top/traffic-standards-kb) - Chinese smart transportation standards knowledge base (GB/JT/GA) for writing solutions with industry standard citations.
+- [haotoo-trip-planner](https://clawhub.ai/wayne-enyaw/haotoo-trip-planner) - Plan and optimize verified travel itineraries via HaoToo MCP.
 
-> **[View all 109 skills in Transportation →](categories/transportation.md)**
+> **[View all 110 skills in Transportation →](categories/transportation.md)**
 </details>
 
 <details>
