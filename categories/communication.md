@@ -152,3 +152,5 @@
 - [ai-calls-china-phone](https://clawhub.ai/ustczz/skills/ai-calls-china-phone) - AI phone calls and inbound reception for mainland China.
 - [assistant-mail](https://clawhub.ai/assistantmail/skills/assistant-mail) - Allowlist/consent agent email for small-team operators.
 - [sending-emails](https://clawhub.ai/mailtrap/sending-emails) - Mailtrap email sending, templates, contacts, domains and inbound email.
+
+- [booth6](https://clawhub.ai/getlake/skills/booth6) - Real outbound phone calls with IVR, hold, transcripts.
