@@ -164,10 +164,10 @@ If you believe a skill in this list should be flagged or has a security concern,
 
 | | | |
 |---|---|---|
-| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (112) | [Communication](#communication) (148) |
+| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (113) | [Communication](#communication) (148) |
 | [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (212) | [Speech & Transcription](#speech--transcription) (48) |
-| [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (164) | [Smart Home & IoT](#smart-home--iot) (40) |
-| [Web & Frontend Development](#web--frontend-development) (907) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
+| [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (165) | [Smart Home & IoT](#smart-home--iot) (40) |
+| [Web & Frontend Development](#web--frontend-development) (908) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
 | [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
 | [Apple Apps & Services](#apple-apps--services) (44) | [Notes & PKM](#notes--pkm) (70) | [Self-Hosted & Automation](#self-hosted--automation) (32) |
@@ -343,8 +343,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [website-generator](https://clawhub.sh/clowreed/skills/website-generator) - Describe your business and B12 builds a polished, launch-ready website right from your agent. No code, no designer, no waiting.
 - [webly](https://clawhub.ai/tokifyi/skills/webly) - Publish websites or share files at a live URL.
 - [shipstatic](https://clawhub.ai/shipstatic-com/skills/shipstatic) - Publish sites at a live link, no account needed.
+- [find-design-skills](https://clawhub.ai/komako-workshop/skills/find-design-skills) - Find and compare open-source design skills using visual examples.
 
-> **[View all 907 skills in Web & Frontend Development →](categories/web-and-frontend-development.md)**
+> **[View all 908 skills in Web & Frontend Development →](categories/web-and-frontend-development.md)**
 </details>
 
 <details>
@@ -617,8 +618,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [fuxux-openclaw-skill](https://clawhub.ai/abogitoff/fuxux-openclaw-skill) - Schedule and publish social media posts to 12 platforms.
 - [bulkpublish](https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish) - Schedule and publish to real social accounts on 15 networks.
 - [antwork](https://clawhub.ai/iker-gonzalez/antwork) - Draft, schedule and publish social posts in each account's voice.
+- [a1lane-schedule-posts](https://clawhub.ai/dheerajitbhu/a1lane-schedule-posts) - Schedule social posts across approved accounts and verify delivery.
 
-> **[View all 112 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
+> **[View all 113 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
 </details>
 
 <details>
@@ -689,8 +691,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [model-hierarchy-skill](https://clawhub.ai/zscole/skills/model-hierarchy-skill) - Route tasks to cheaper models based on complexity.
 - [never-twice](https://clawhub.ai/cognicore-dev/skills/never-twice) - Learns from corrected mistakes so agents never repeat them.
 - [the-big-council](https://clawhub.ai/lukefen31/skills/the-big-council) - Anonymous multi-model blind second opinions via MCP.
+- [agent-memory-discipline](https://clawhub.ai/olyati/agent-memory-discipline) - Guides agents to flag contradictions and preserve decision history.
 
-> **[View all 164 skills in AI & LLMs →](categories/ai-and-llms.md)**
+> **[View all 165 skills in AI & LLMs →](categories/ai-and-llms.md)**
 </details>
 
 <details>
