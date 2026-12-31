@@ -911,4 +911,4 @@
 - [zulk-short-url-skill](https://clawskills.sh/skills/agentmilindu-zulk-short-url-skill) - Premium AI-first URL shortening and management with real-time analytics and team collaboration via MCP.
 - [webly](https://clawhub.ai/tokifyi/skills/webly) - Publish websites or share files at a live URL.
 - [shipstatic](https://clawhub.ai/shipstatic-com/skills/shipstatic) - Publish sites at a live link, no account needed.
-- [find-design-skills](https://clawhub.ai/komako-workshop/skills/find-design-skills) - Search and compare 800+ head-to-head tested open-source UI, frontend, motion, 3D, and video design skills with visual verdicts.
+- [find-design-skills](https://clawhub.ai/komako-workshop/skills/find-design-skills) - Find and compare open-source design skills using visual examples.

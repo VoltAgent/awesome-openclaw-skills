@@ -1,21 +1,21 @@
 <div align="center">
 
 <a href="https://clawskills.sh/">
-<img width="1500" height="500" alt="social" src="https://github.com/user-attachments/assets/a6f310af-8fed-4766-9649-b190575b399d" />
+<img width="1500" height="500" alt="OpenClaw Skills Collection by VoltAgent" src="./assets/openclaw-skills-collection.png" />
 </a>
 
 <br/>
 <br/>
 
 <div align="center">
-    <strong>Discover 5300+ community-built OpenClaw skills, organized by category.
+    <strong>Explore community-built OpenClaw skills selected from 6,000+ ClawHub entries and organized by category.
     </strong>
     <br />
     <br />
 </div>
   
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Skills Count](https://img.shields.io/badge/skills-5200-blue?style=flat-square)](#table-of-contents)
+[![Curated from 6,000+ skills](https://img.shields.io/badge/curated%20from-6000%2B%20skills-blue?style=flat-square)](#table-of-contents)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-clawdbot-skills?label=Last%20update&style=flat-square)](https://github.com/VoltAgent/awesome-clawdbot-skills/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=flat-square&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -343,8 +343,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [website-generator](https://clawhub.sh/clowreed/skills/website-generator) - Describe your business and B12 builds a polished, launch-ready website right from your agent. No code, no designer, no waiting.
 - [webly](https://clawhub.ai/tokifyi/skills/webly) - Publish websites or share files at a live URL.
 - [shipstatic](https://clawhub.ai/shipstatic-com/skills/shipstatic) - Publish sites at a live link, no account needed.
-
-- [find-design-skills](https://clawhub.ai/komako-workshop/skills/find-design-skills) - Search and compare 800+ head-to-head tested open-source UI, frontend, motion, 3D, and video design skills with visual verdicts.
+- [find-design-skills](https://clawhub.ai/komako-workshop/skills/find-design-skills) - Find and compare open-source design skills using visual examples.
 
 > **[View all 908 skills in Web & Frontend Development →](categories/web-and-frontend-development.md)**
 </details>
