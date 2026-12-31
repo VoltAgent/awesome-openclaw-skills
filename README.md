@@ -164,7 +164,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 
 | | | |
 |---|---|---|
-| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (113) | [Communication](#communication) (148) |
+| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (113) | [Communication](#communication) (149) |
 | [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (212) | [Speech & Transcription](#speech--transcription) (48) |
 | [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (165) | [Smart Home & IoT](#smart-home--iot) (40) |
 | [Web & Frontend Development](#web--frontend-development) (908) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
@@ -966,8 +966,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [pilot-protocol](https://clawhub.ai/teoslayer/pilot-protocol) - Encrypted peer-to-peer messaging, trust, and task delegation between agents.
 - [atomicmail](https://clawhub.ai/atomicmail/atomicmail) - Agent-owned @atomicmail.ai inbox over JMAP. PoW signup, no API keys.
 - [sending-emails](https://clawhub.ai/mailtrap/sending-emails) - Mailtrap email sending, templates, contacts, domains and inbound email.
+- [alice-and-bot](https://clawhub.ai/uriva/skills/alice-and-bot) - E2E encrypted chat rooms and website widget for agents.
 
-> **[View all 148 skills in Communication →](categories/communication.md)**
+> **[View all 149 skills in Communication →](categories/communication.md)**
 </details>
 
 <details>
