@@ -1,21 +1,21 @@
 <div align="center">
 
 <a href="https://clawskills.sh/">
-<img width="1500" height="500" alt="social" src="https://github.com/user-attachments/assets/a6f310af-8fed-4766-9649-b190575b399d" />
+<img width="1500" height="500" alt="OpenClaw Skills Collection by VoltAgent" src="./assets/openclaw-skills-collection.png" />
 </a>
 
 <br/>
 <br/>
 
 <div align="center">
-    <strong>Discover 5300+ community-built OpenClaw skills, organized by category.
+    <strong>Explore community-built OpenClaw skills selected from 6,000+ ClawHub entries and organized by category.
     </strong>
     <br />
     <br />
 </div>
   
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Skills Count](https://img.shields.io/badge/skills-5200-blue?style=flat-square)](#table-of-contents)
+[![Curated from 6,000+ skills](https://img.shields.io/badge/curated%20from-6000%2B%20skills-blue?style=flat-square)](#table-of-contents)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-clawdbot-skills?label=Last%20update&style=flat-square)](https://github.com/VoltAgent/awesome-clawdbot-skills/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=flat-square&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -166,7 +166,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 |---|---|---|
 | [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (112) | [Communication](#communication) (148) |
 | [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (211) | [Speech & Transcription](#speech--transcription) (48) |
-| [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (164) | [Smart Home & IoT](#smart-home--iot) (40) |
+| [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (165) | [Smart Home & IoT](#smart-home--iot) (40) |
 | [Web & Frontend Development](#web--frontend-development) (907) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
 | [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
@@ -690,7 +690,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [the-big-council](https://clawhub.ai/lukefen31/skills/the-big-council) - Anonymous multi-model blind second opinions via MCP.
 - [agent-memory-discipline](https://clawhub.ai/olyati/agent-memory-discipline) - Guides agents to flag contradictions and preserve decision history.
 
-> **[View all 164 skills in AI & LLMs →](categories/ai-and-llms.md)**
+> **[View all 165 skills in AI & LLMs →](categories/ai-and-llms.md)**
 </details>
 
 <details>
