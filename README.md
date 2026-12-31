@@ -654,7 +654,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [boss-ai-agent](https://clawskills.sh/skills/tonypk-boss-ai-agent) - AI management middleware with 14 mentors and 9 culture packs.
 - [FlowBoard](https://clawhub.ai/rasimme/plugins/flowboard) - Persistent per-project context and Kanban for agents.
 - [frihet-erp](https://clawhub.ai/frihet-io/frihet-erp) - AI-native ERP for business operations, documents, CRM, and team workflows.
-- [lemongraph](https://clawhub.ai/thegeorgekats/lemongraph) - Personal task manager and meeting point for daily priorities and agents: turns conversations into action items with exact quotes and people notes over MCP.
+- [lemongraph](https://clawhub.ai/thegeorgekats/lemongraph) - Turn meeting notes into prioritized tasks with source context.
 
 > **[View all 212 skills in Productivity & Tasks →](categories/productivity-and-tasks.md)**
 
