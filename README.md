@@ -164,7 +164,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 
 | | | |
 |---|---|---|
-| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (113) | [Communication](#communication) (148) |
+| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (114) | [Communication](#communication) (148) |
 | [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (212) | [Speech & Transcription](#speech--transcription) (48) |
 | [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (165) | [Smart Home & IoT](#smart-home--iot) (40) |
 | [Web & Frontend Development](#web--frontend-development) (908) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
@@ -619,8 +619,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [bulkpublish](https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish) - Schedule and publish to real social accounts on 15 networks.
 - [antwork](https://clawhub.ai/iker-gonzalez/antwork) - Draft, schedule and publish social posts in each account's voice.
 - [a1lane-schedule-posts](https://clawhub.ai/dheerajitbhu/a1lane-schedule-posts) - Schedule social posts across approved accounts and verify delivery.
+- [parrotrank](https://clawhub.ai/coduy96/parrotrank) - Live Google SERP, AI citation tracking, and technical AEO audits.
 
-> **[View all 113 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
+> **[View all 114 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
 </details>
 
 <details>
