@@ -1,21 +1,21 @@
 <div align="center">
 
 <a href="https://clawskills.sh/">
-<img width="1500" height="500" alt="social" src="https://github.com/user-attachments/assets/a6f310af-8fed-4766-9649-b190575b399d" />
+<img width="1500" height="500" alt="OpenClaw Skills Collection by VoltAgent" src="./assets/openclaw-skills-collection.png" />
 </a>
 
 <br/>
 <br/>
 
 <div align="center">
-    <strong>Discover 5300+ community-built OpenClaw skills, organized by category.
+    <strong>Explore community-built OpenClaw skills selected from 6,000+ ClawHub entries and organized by category.
     </strong>
     <br />
     <br />
 </div>
   
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Skills Count](https://img.shields.io/badge/skills-5200-blue?style=flat-square)](#table-of-contents)
+[![Curated from 6,000+ skills](https://img.shields.io/badge/curated%20from-6000%2B%20skills-blue?style=flat-square)](#table-of-contents)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-clawdbot-skills?label=Last%20update&style=flat-square)](https://github.com/VoltAgent/awesome-clawdbot-skills/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=flat-square&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -164,10 +164,10 @@ If you believe a skill in this list should be flagged or has a security concern,
 
 | | | |
 |---|---|---|
-| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (113) | [Communication](#communication) (148) |
-| [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (211) | [Speech & Transcription](#speech--transcription) (48) |
-| [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (164) | [Smart Home & IoT](#smart-home--iot) (40) |
-| [Web & Frontend Development](#web--frontend-development) (907) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
+| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (114) | [Communication](#communication) (148) |
+| [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (212) | [Speech & Transcription](#speech--transcription) (48) |
+| [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (165) | [Smart Home & IoT](#smart-home--iot) (40) |
+| [Web & Frontend Development](#web--frontend-development) (908) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
 | [DevOps & Cloud](#devops--cloud) (378) | [Calendar & Scheduling](#calendar--scheduling) (66) | |
 | [Image & Video Generation](#image--video-generation) (175) | [Media & Streaming](#media--streaming) (84) | [PDF & Documents](#pdf--documents) (103) |
 | [Apple Apps & Services](#apple-apps--services) (44) | [Notes & PKM](#notes--pkm) (70) | [Self-Hosted & Automation](#self-hosted--automation) (32) |
@@ -343,8 +343,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [website-generator](https://clawhub.sh/clowreed/skills/website-generator) - Describe your business and B12 builds a polished, launch-ready website right from your agent. No code, no designer, no waiting.
 - [webly](https://clawhub.ai/tokifyi/skills/webly) - Publish websites or share files at a live URL.
 - [shipstatic](https://clawhub.ai/shipstatic-com/skills/shipstatic) - Publish sites at a live link, no account needed.
+- [find-design-skills](https://clawhub.ai/komako-workshop/skills/find-design-skills) - Find and compare open-source design skills using visual examples.
 
-> **[View all 907 skills in Web & Frontend Development →](categories/web-and-frontend-development.md)**
+> **[View all 908 skills in Web & Frontend Development →](categories/web-and-frontend-development.md)**
 </details>
 
 <details>
@@ -617,9 +618,10 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [fuxux-openclaw-skill](https://clawhub.ai/abogitoff/fuxux-openclaw-skill) - Schedule and publish social media posts to 12 platforms.
 - [bulkpublish](https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish) - Schedule and publish to real social accounts on 15 networks.
 - [antwork](https://clawhub.ai/iker-gonzalez/antwork) - Draft, schedule and publish social posts in each account's voice.
+- [a1lane-schedule-posts](https://clawhub.ai/dheerajitbhu/a1lane-schedule-posts) - Schedule social posts across approved accounts and verify delivery.
 - [parrotrank](https://clawhub.ai/coduy96/parrotrank) - Live Google SERP, AI citation tracking, and technical AEO audits.
 
-> **[View all 113 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
+> **[View all 114 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
 </details>
 
 <details>
@@ -655,8 +657,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [boss-ai-agent](https://clawskills.sh/skills/tonypk-boss-ai-agent) - AI management middleware with 14 mentors and 9 culture packs.
 - [FlowBoard](https://clawhub.ai/rasimme/plugins/flowboard) - Persistent per-project context and Kanban for agents.
 - [frihet-erp](https://clawhub.ai/frihet-io/frihet-erp) - AI-native ERP for business operations, documents, CRM, and team workflows.
+- [lemongraph](https://clawhub.ai/thegeorgekats/lemongraph) - Turn meeting notes into prioritized tasks with source context.
 
-> **[View all 211 skills in Productivity & Tasks →](categories/productivity-and-tasks.md)**
+> **[View all 212 skills in Productivity & Tasks →](categories/productivity-and-tasks.md)**
 
 </details>
 
@@ -689,8 +692,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [model-hierarchy-skill](https://clawhub.ai/zscole/skills/model-hierarchy-skill) - Route tasks to cheaper models based on complexity.
 - [never-twice](https://clawhub.ai/cognicore-dev/skills/never-twice) - Learns from corrected mistakes so agents never repeat them.
 - [the-big-council](https://clawhub.ai/lukefen31/skills/the-big-council) - Anonymous multi-model blind second opinions via MCP.
+- [agent-memory-discipline](https://clawhub.ai/olyati/agent-memory-discipline) - Guides agents to flag contradictions and preserve decision history.
 
-> **[View all 164 skills in AI & LLMs →](categories/ai-and-llms.md)**
+> **[View all 165 skills in AI & LLMs →](categories/ai-and-llms.md)**
 </details>
 
 <details>
