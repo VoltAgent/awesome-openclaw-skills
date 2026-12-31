@@ -2,7 +2,7 @@
 
 [← Back to main list](../README.md#table-of-contents)
 
-**175 skills**
+**176 skills**
 
 - [aada](https://clawskills.sh/skills/rylena-aada) - Create and send fun, personality-rich promotional messages from one agent to the Moltbook audience.
 - [ace-music](https://clawskills.sh/skills/fspecii-ace-music) - Generate AI music using ACE-Step 1.5 via ACE Music's free API.
@@ -179,3 +179,4 @@
 - [viral-video-teardown-remake](https://clawhub.ai/beatra-ai/viral-video-teardown-remake) - Break down a short video's beats, then remake it.
 - [archlang](https://clawhub.ai/chanmeng666/archlang) - Floor plans as code; the compiler draws and checks them.
 - [feeling-search](https://clawhub.ai/xixi048/feeling-search) - Turn one vague feeling into the matching visual style.
+- [apexer-product-video-storyboard](https://clawhub.ai/apexerai/apexer-product-video-storyboard) - Plan compliant 9:16 e-commerce product video storyboards with safe-zone checks.
