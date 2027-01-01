@@ -179,3 +179,4 @@
 - [viral-video-teardown-remake](https://clawhub.ai/beatra-ai/viral-video-teardown-remake) - Break down a short video's beats, then remake it.
 - [archlang](https://clawhub.ai/chanmeng666/archlang) - Floor plans as code; the compiler draws and checks them.
 - [feeling-search](https://clawhub.ai/xixi048/feeling-search) - Turn one vague feeling into the matching visual style.
+- [image-text-edit-planner](https://clawhub.ai/windycylind/image-text-edit-planner) - Plan compliant same-font image text edits, workflow routing, credit estimates, and zero-upload local privacy redactions via SameFont AI Remote MCP.
