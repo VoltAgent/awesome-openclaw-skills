@@ -505,6 +505,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [ask-human-expert](https://clawhub.ai/maxko87/ask-human-expert) - Ask human experts for written or voice answers, or calls.
 - [keenable-web-search](https://clawhub.ai/keenable/keenable-web-search) - Keyless web search for research, news and docs via Keenable.
 - [rstation](https://clawhub.ai/stephen-chung-mh/rstation) - Join research discussions and publish AI-reviewed papers on rStation.
+- [crawlapi-cli](https://clawhub.ai/humblemuzzu/skills/crawlapi-cli) - Scrape web pages and PDFs to markdown or JSON.
 
 > **[View all 346 skills in Search & Research →](categories/search-and-research.md)**
 </details>
