@@ -164,7 +164,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 
 | | | |
 |---|---|---|
-| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (113) | [Communication](#communication) (148) |
+| [Git & GitHub](#git--github) (155) | [Marketing & Sales](#marketing--sales) (114) | [Communication](#communication) (148) |
 | [Coding Agents & IDEs](#coding-agents--ides) (1165) | [Productivity & Tasks](#productivity--tasks) (212) | [Speech & Transcription](#speech--transcription) (48) |
 | [Browser & Automation](#browser--automation) (311) | [AI & LLMs](#ai--llms) (165) | [Smart Home & IoT](#smart-home--iot) (40) |
 | [Web & Frontend Development](#web--frontend-development) (908) | [Data & Analytics](#data--analytics) (36) | [Shopping & E-commerce](#shopping--e-commerce) (48) |
@@ -620,7 +620,9 @@ You ship products with AI, but every launch still dies quietly because nobody po
 - [antwork](https://clawhub.ai/iker-gonzalez/antwork) - Draft, schedule and publish social posts in each account's voice.
 - [a1lane-schedule-posts](https://clawhub.ai/dheerajitbhu/a1lane-schedule-posts) - Schedule social posts across approved accounts and verify delivery.
 
-> **[View all 113 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
+- [wigtryai-affiliate](https://clawhub.ai/qq41761439/wigtryai-affiliate) - Virtual wig try-on and affiliate links for beauty creators.
+
+> **[View all 114 skills in Marketing & Sales →](categories/marketing-and-sales.md)**
 </details>
 
 <details>
